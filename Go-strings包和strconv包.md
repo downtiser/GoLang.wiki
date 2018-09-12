@@ -16,4 +16,7 @@
 * `func Split(s, sep string) []string`, 用去掉s中出现的sep的方式进行分割，会分割到结尾，并返回生成的所有片段组成的切片（每一个sep都会进行一次切割，即使两个sep相邻，也会进行两次切割）。如果sep为空字符，Split会将s切分成每一个unicode码值一个字符串。
 * `func Join(a []string, sep string) string`,将slice中的每个字符以指定分隔符拼接成一个字符串
 
+#### strconv包主要用法:
+* `func Itoa(i int) string`, 将整数转为字符串
+* `func Atoi(s string) (i int, err error)`, 将字符串转为整数，如果无法转换，会返回error错误,接受时要用两个变量接受
 
