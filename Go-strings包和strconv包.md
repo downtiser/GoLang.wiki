@@ -9,7 +9,7 @@
 * `func ToLower(s string) string`, 返回将原字符串全部转为小写的字符串
 * `func ToUpper(s string) string`, 替换为大写
 * `func Trim(s string, cutset string) string`, 返回将s前后端所有cutset包含的utf-8码值都去掉的字符串, `strings.Trim("nonoob is a noon", "no")`>>>`b is a`
-* `func TrimSpace(s string) string`, 返回将s前后端所有空白（unicode.IsSpace指定）都去掉的字符串
+* `func TrimSpace(s string) string`, 返回将s前后端所有空白（unicode.IsSpace指定）都去掉的字符串（包括\n, \r）
 * `func TrimLeft(s string, cutset string) string`, 返回将s前端所有cutset包含的utf-8码值都去掉的字符串
 * `func TrimRight(s string, cutset string) string`, 返回将s后端所有cutset包含的utf-8码值都去掉的字符串
 * `func Fields(s string) []string`,返回将字符串按照空白（unicode.IsSpace确定，可以是一到多个连续的空白字符）分割的多个字符串。如果字符串全部是空白或者是空字符串的话，会返回空切片
@@ -19,4 +19,5 @@
 #### strconv包主要用法:
 * `func Itoa(i int) string`, 将整数转为字符串
 * `func Atoi(s string) (i int, err error)`, 将字符串转为整数，如果无法转换，会返回error错误,接受时要用两个变量接受
+
 
