@@ -16,4 +16,26 @@ const (
     Hour                 = 60 * Minute
 )
 ```
-* 
+* 获取一段程序运行的耗时:
+```go
+//Downtiser
+package main
+
+import (
+	"fmt"
+	"time"
+)
+
+func test()  {
+	time.Sleep(time.Millisecond*150)
+}
+
+func main()  {
+	now := time.Now()
+	fmt.Println(now.Format("2006/1/02 15:04:05"))
+	start_time := time.Now().UnixNano()
+	test()
+	end_time := time.Now().UnixNano()
+	fmt.Printf("cost>>> %d us", (end_time - start_time)/1000)
+}
+```
